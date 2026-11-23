@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdsGuard</string>
+    <string name="tile_label">AdsGuard</string>
+    <string name="accessibility_description">AdsGuard menutup iklan layar penuh dan pop-up secara otomatis. Layanan ini hanya mencari tombol tutup pada layar iklan dan tidak menyimpan atau mengirim isi layar.</string>
+</resources>
